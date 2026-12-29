@@ -1,0 +1,46 @@
+{
+  "name": "orbit-mpp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Policy-Enforced AI Agent Treasury, Pay-Per-Token Streaming MPP Gateway, and CLI for Stellar Protocol 30",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "bin": {
+    "orbit-mpp": "./dist/cli.js",
+    "stellar-mpp": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:web": "vite build apps/web",
+    "test": "vitest run",
+    "gateway": "tsx src/gateway/server.ts",
+    "web": "vite apps/web",
+    "cli": "tsx src/cli.ts",
+    "demo": "tsx scripts/demo.ts",
+    "setup:testnet": "tsx scripts/setup-testnet.ts"
+  },
+  "dependencies": {
+    "@stellar/mpp": "^0.7.1",
+    "@stellar/stellar-sdk": "^15.1.0",
+    "express": "^5.1.0",
+    "mppx": "^0.6.31",
+    "viem": "^2.53.1",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7",
+    "vitest": "^3.0.4"
+  }
+}

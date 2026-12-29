@@ -1,0 +1,10 @@
+node_modules/
+dist/
+apps/web/dist/
+target/
+test_snapshots/
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store

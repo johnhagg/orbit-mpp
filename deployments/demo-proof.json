@@ -1,0 +1,12 @@
+{
+  "network": "stellar:testnet",
+  "timestamp": "2026-12-29T15:29:25.779Z",
+  "vaultContractId": "CD7TV6DMVJFK6PLCEJ2SKSGYX4OYSGKXMI5AHQAFZIGHJFNEU2YCIOV3",
+  "channelContractId": "CB32L3HNVTISWYKOMXVSELO6JDEDHA5VAPN7OFXQR6DS4PMUWAVSAHTO",
+  "transactions": {
+    "vaultCustodyCharge": "11bc87018e8cc6b355e158975c6fed978cfbf19c2909a9c0ccc31388f764381c",
+    "mppCharge": "34cad449579e4eb6e287713596429fd8c1e81b71b968dddd0a1bf854e3e05f69",
+    "channelClose": "955f5bd728980c9f40ea68ab5ee6cb4e93bdd3682736682633dd73735f972d0f"
+  },
+  "attackBlocked": "OrbitGuard Policy Blocked Payment: Merchant GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWHF is NOT in the on-chain allowlist"
+}
